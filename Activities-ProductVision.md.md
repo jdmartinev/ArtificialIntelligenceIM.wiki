@@ -1,3 +1,0 @@
-# Product vision
-
-ss{ñdkjaslkfjadñflksdñflhal
