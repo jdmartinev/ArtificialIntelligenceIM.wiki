@@ -34,3 +34,9 @@ Welcome to the ArtificialIntelligenceIM wiki!
    3. [Retrospective 3](#)
    4. [Retrospective 4](#)
 
+## 2. Activities
+
+   1. [Product vision](ProductVision.md)
+   
+
+
